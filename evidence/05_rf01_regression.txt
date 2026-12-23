@@ -1,0 +1,14 @@
+test_confirmed_express_after_standard_keeps_double_price (test_rf01_quote_cache.Rf01QuoteCacheTests.test_confirmed_express_after_standard_keeps_double_price) ... ok
+test_express_quote_after_standard_same_weight_is_not_aliased (test_rf01_quote_cache.Rf01QuoteCacheTests.test_express_quote_after_standard_same_weight_is_not_aliased) ... ok
+test_same_weight_in_other_zone_is_quoted_separately (test_rf01_quote_cache.Rf01QuoteCacheTests.test_same_weight_in_other_zone_is_quoted_separately) ... ok
+test_standard_quote_after_express_same_weight_is_not_aliased (test_rf01_quote_cache.Rf01QuoteCacheTests.test_standard_quote_after_express_same_weight_is_not_aliased) ... ok
+test_tariff_arithmetic_is_correct_for_both_services (test_rf01_quote_cache.Rf01QuoteCacheTests.test_tariff_arithmetic_is_correct_for_both_services) ... ok
+test_dispatch (test_smoke.RouteTests.test_dispatch) ... ok
+test_express (test_smoke.RouteTests.test_express) ... ok
+test_receipt (test_smoke.RouteTests.test_receipt) ... ok
+test_standard (test_smoke.RouteTests.test_standard) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.002s
+
+OK
