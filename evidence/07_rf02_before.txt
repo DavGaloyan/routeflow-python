@@ -1,0 +1,35 @@
+test_confirmation_after_rate_update_uses_new_rate (tests.test_rf02_tariff_update.Rf02TariffUpdateTests.test_confirmation_after_rate_update_uses_new_rate) ... FAIL
+test_other_zone_quote_is_not_affected_by_update (tests.test_rf02_tariff_update.Rf02TariffUpdateTests.test_other_zone_quote_is_not_affected_by_update) ... ok
+test_quote_after_rate_update_uses_new_rate (tests.test_rf02_tariff_update.Rf02TariffUpdateTests.test_quote_after_rate_update_uses_new_rate) ... FAIL
+test_quote_after_second_rate_update_uses_latest_rate (tests.test_rf02_tariff_update.Rf02TariffUpdateTests.test_quote_after_second_rate_update_uses_latest_rate) ... FAIL
+test_tariff_book_calculation_reflects_update (tests.test_rf02_tariff_update.Rf02TariffUpdateTests.test_tariff_book_calculation_reflects_update) ... ok
+test_uncached_route_already_uses_new_rate_after_update (tests.test_rf02_tariff_update.Rf02TariffUpdateTests.test_uncached_route_already_uses_new_rate_after_update) ... ok
+
+======================================================================
+FAIL: test_confirmation_after_rate_update_uses_new_rate (tests.test_rf02_tariff_update.Rf02TariffUpdateTests.test_confirmation_after_rate_update_uses_new_rate)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\tests\test_rf02_tariff_update.py", line 25, in test_confirmation_after_rate_update_uses_new_rate
+    self.assertEqual(self.app.bookings.confirm("north", 2, "standard")["amount"], 240)
+AssertionError: 200 != 240
+
+======================================================================
+FAIL: test_quote_after_rate_update_uses_new_rate (tests.test_rf02_tariff_update.Rf02TariffUpdateTests.test_quote_after_rate_update_uses_new_rate)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\tests\test_rf02_tariff_update.py", line 20, in test_quote_after_rate_update_uses_new_rate
+    self.assertEqual(self.app.quotes.quote("north", 2, "standard"), 240)
+AssertionError: 200 != 240
+
+======================================================================
+FAIL: test_quote_after_second_rate_update_uses_latest_rate (tests.test_rf02_tariff_update.Rf02TariffUpdateTests.test_quote_after_second_rate_update_uses_latest_rate)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\tests\test_rf02_tariff_update.py", line 30, in test_quote_after_second_rate_update_uses_latest_rate
+    self.assertEqual(self.app.quotes.quote("south", 4, "express"), 720)
+AssertionError: 640 != 720
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.006s
+
+FAILED (failures=3)
