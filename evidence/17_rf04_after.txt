@@ -1,0 +1,29 @@
+test_cargo_is_not_aliased_with_standard_on_same_route (tests.test_rf04_tariff_catalog.Rf04TariffCatalogTests.test_cargo_is_not_aliased_with_standard_on_same_route) ... ok
+test_cargo_uses_regular_lane_and_express_stays_priority (tests.test_rf04_tariff_catalog.Rf04TariffCatalogTests.test_cargo_uses_regular_lane_and_express_stays_priority) ... ok
+test_confirmed_receipt_is_fixed_when_factor_changes (tests.test_rf04_tariff_catalog.Rf04TariffCatalogTests.test_confirmed_receipt_is_fixed_when_factor_changes) ... ok
+test_existing_rates_and_factors_are_preserved (tests.test_rf04_tariff_catalog.Rf04TariffCatalogTests.test_existing_rates_and_factors_are_preserved) ... ok
+test_factor_update_does_not_touch_other_services (tests.test_rf04_tariff_catalog.Rf04TariffCatalogTests.test_factor_update_does_not_touch_other_services) ... ok
+test_new_zone_west_and_service_cargo_are_priced (tests.test_rf04_tariff_catalog.Rf04TariffCatalogTests.test_new_zone_west_and_service_cargo_are_priced) ... ok
+test_update_factor_applies_to_new_quotes_without_restart (tests.test_rf04_tariff_catalog.Rf04TariffCatalogTests.test_update_factor_applies_to_new_quotes_without_restart) ... ok
+test_update_factor_changes_all_new_quotes_using_service (tests.test_rf04_tariff_catalog.Rf04TariffCatalogTests.test_update_factor_changes_all_new_quotes_using_service) ... ok
+test_update_factor_rejects_invalid_values (tests.test_rf04_tariff_catalog.Rf04TariffCatalogTests.test_update_factor_rejects_invalid_values) ... ok
+test_update_factor_rejects_unknown_service (tests.test_rf04_tariff_catalog.Rf04TariffCatalogTests.test_update_factor_rejects_unknown_service) ... ok
+test_cached_route_does_not_bypass_validation (tests.test_validation_edges.ShipmentValidationTests.test_cached_route_does_not_bypass_validation) ... ok
+test_confirm_rejects_non_integer_weights (tests.test_validation_edges.ShipmentValidationTests.test_confirm_rejects_non_integer_weights) ... ok
+test_confirm_rejects_non_positive_weights (tests.test_validation_edges.ShipmentValidationTests.test_confirm_rejects_non_positive_weights) ... ok
+test_confirm_rejects_unknown_service (tests.test_validation_edges.ShipmentValidationTests.test_confirm_rejects_unknown_service) ... ok
+test_confirm_rejects_unknown_zone (tests.test_validation_edges.ShipmentValidationTests.test_confirm_rejects_unknown_zone) ... ok
+test_failed_confirmation_does_not_create_booking (tests.test_validation_edges.ShipmentValidationTests.test_failed_confirmation_does_not_create_booking) ... ok
+test_failed_update_does_not_change_revision_or_valid_prices (tests.test_validation_edges.ShipmentValidationTests.test_failed_update_does_not_change_revision_or_valid_prices) ... ok
+test_large_weight_keeps_integer_amount (tests.test_validation_edges.ShipmentValidationTests.test_large_weight_keeps_integer_amount) ... ok
+test_minimum_weight_one_is_accepted (tests.test_validation_edges.ShipmentValidationTests.test_minimum_weight_one_is_accepted) ... ok
+test_public_rate_mapping_is_read_only (tests.test_validation_edges.ShipmentValidationTests.test_public_rate_mapping_is_read_only) ... ok
+test_quote_rejects_invalid_requests_with_value_error (tests.test_validation_edges.ShipmentValidationTests.test_quote_rejects_invalid_requests_with_value_error) ... ok
+test_update_rejects_invalid_rate (tests.test_validation_edges.ShipmentValidationTests.test_update_rejects_invalid_rate) ... ok
+test_update_rejects_unknown_zone (tests.test_validation_edges.ShipmentValidationTests.test_update_rejects_unknown_zone) ... ok
+test_concurrent_confirmations_keep_unique_numbers_and_correct_amounts (tests.test_concurrency.ConcurrentConfirmationTests.test_concurrent_confirmations_keep_unique_numbers_and_correct_amounts) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 0.020s
+
+OK

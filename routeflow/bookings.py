@@ -1,4 +1,5 @@
 from dataclasses import dataclass
+from threading import RLock
 
 
 @dataclass(frozen=True)
@@ -13,14 +14,17 @@ class Booking:
 class BookingStore:
     def __init__(self):
         self._items = {}
+        self._lock = RLock()
 
     def add(self, zone, weight, service, amount):
-        item = Booking(len(self._items) + 1, zone, weight, service, amount)
-        self._items[item.number] = item
-        return item
+        with self._lock:
+            item = Booking(len(self._items) + 1, zone, weight, service, amount)
+            self._items[item.number] = item
+            return item
 
     def get(self, number):
-        return self._items[number]
+        with self._lock:
+            return self._items[number]
 
 
 class BookingService:
@@ -29,8 +33,6 @@ class BookingService:
         self.store = store
 
     def confirm(self, zone, weight, service):
-        if weight <= 0 or service not in ("standard", "express"):
-            raise ValueError("invalid shipment")
         amount = self.quotes.quote(zone, weight, service)
         item = self.store.add(zone, weight, service, amount)
         return {"number": item.number, "amount": item.amount}
