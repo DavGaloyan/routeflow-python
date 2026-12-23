@@ -9,7 +9,7 @@ class Application:
         self.quotes = QuoteService(self.tariffs)
         self.store = BookingStore()
         self.bookings = BookingService(self.quotes, self.store)
-        self.receipts = ReceiptService(self.store, self.quotes)
+        self.receipts = ReceiptService(self.store)
         self.dispatch = DispatchService()
 
 if __name__ == "__main__":

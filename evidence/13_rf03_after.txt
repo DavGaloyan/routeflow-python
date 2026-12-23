@@ -1,0 +1,10 @@
+test_new_confirmation_uses_new_rate_while_old_receipt_stays_fixed (tests.test_rf03_receipt_snapshot.Rf03ReceiptSnapshotTests.test_new_confirmation_uses_new_rate_while_old_receipt_stays_fixed) ... ok
+test_receipt_keeps_confirmed_amount_after_explicit_refresh (tests.test_rf03_receipt_snapshot.Rf03ReceiptSnapshotTests.test_receipt_keeps_confirmed_amount_after_explicit_refresh) ... ok
+test_receipt_keeps_confirmed_amount_after_rate_update (tests.test_rf03_receipt_snapshot.Rf03ReceiptSnapshotTests.test_receipt_keeps_confirmed_amount_after_rate_update) ... ok
+test_receipt_survives_multiple_tariff_changes (tests.test_rf03_receipt_snapshot.Rf03ReceiptSnapshotTests.test_receipt_survives_multiple_tariff_changes) ... ok
+test_receipts_match_confirmed_amounts_for_different_services (tests.test_rf03_receipt_snapshot.Rf03ReceiptSnapshotTests.test_receipts_match_confirmed_amounts_for_different_services) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.003s
+
+OK
