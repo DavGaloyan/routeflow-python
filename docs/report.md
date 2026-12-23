@@ -4,7 +4,7 @@
 
 **ФИО / группа / вариант:** `[ФИО]` / `[группа]` / `[вариант: RouteFlow, RF-01]`.
 
-**Ссылка на репозиторий:** локальный Git-репозиторий `C:\Documents\01_routeflow_python\01_routeflow_python`, ветка `main`, финальный коммит помечен тегом `final`; удалённый репозиторий не создавался.
+**Ссылка на репозиторий:** https://github.com/DavGaloyan/routeflow-python — публичный репозиторий, ветка `main`, финальный коммит помечен тегом `final`; локальная копия — `C:\Documents\01_routeflow_python\01_routeflow_python`.
 
 **Версия Python:** 3.12.3 (по README требуется 3.10+); внешние библиотеки не используются.
 
@@ -206,6 +206,7 @@ python -m unittest discover -s tests -v
 **История Git** (`git log --oneline`, актуальные хэши после переупорядочивания):
 
 ```text
+e1315b1 docs: add technical report, update README and final regression evidence
 d14d105 feat RF-04: add west/cargo catalog, factor updates and central validation
 5d91b49 evidence RF-04: record impact plan and red acceptance/boundary tests
 4128d78 fix RF-03: snapshot confirmed amount in Booking and read it in receipts
@@ -218,7 +219,7 @@ f5eafd9 evidence: baseline application and smoke test output
 91a6099 baseline: import RouteFlow project as received
 ```
 
-Финальный коммит с отчётом, README и итоговыми свидетельствами помечен тегом `final`.
+Финальный коммит с Word-версией отчёта, ссылкой на GitHub и итоговыми свидетельствами помечен тегом `final`.
 
 **Нерешённые риски и приоритеты.**
 

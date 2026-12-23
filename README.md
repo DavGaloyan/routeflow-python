@@ -1,4 +1,7 @@
 # RouteFlow — сервис расчёта доставки
+
+Репозиторий: https://github.com/DavGaloyan/routeflow-python
+
 Python 3.10+. Внешние библиотеки не нужны. Запуск из каталога проекта:
 ```
 python -m routeflow.app
