@@ -1,0 +1,489 @@
+test_cargo_is_not_aliased_with_standard_on_same_route (tests.test_rf04_tariff_catalog.Rf04TariffCatalogTests.test_cargo_is_not_aliased_with_standard_on_same_route) ... ERROR
+test_cargo_uses_regular_lane_and_express_stays_priority (tests.test_rf04_tariff_catalog.Rf04TariffCatalogTests.test_cargo_uses_regular_lane_and_express_stays_priority) ... ERROR
+test_confirmed_receipt_is_fixed_when_factor_changes (tests.test_rf04_tariff_catalog.Rf04TariffCatalogTests.test_confirmed_receipt_is_fixed_when_factor_changes) ... ERROR
+test_existing_rates_and_factors_are_preserved (tests.test_rf04_tariff_catalog.Rf04TariffCatalogTests.test_existing_rates_and_factors_are_preserved) ... ok
+test_factor_update_does_not_touch_other_services (tests.test_rf04_tariff_catalog.Rf04TariffCatalogTests.test_factor_update_does_not_touch_other_services) ... ERROR
+test_new_zone_west_and_service_cargo_are_priced (tests.test_rf04_tariff_catalog.Rf04TariffCatalogTests.test_new_zone_west_and_service_cargo_are_priced) ... ERROR
+test_update_factor_applies_to_new_quotes_without_restart (tests.test_rf04_tariff_catalog.Rf04TariffCatalogTests.test_update_factor_applies_to_new_quotes_without_restart) ... ERROR
+test_update_factor_changes_all_new_quotes_using_service (tests.test_rf04_tariff_catalog.Rf04TariffCatalogTests.test_update_factor_changes_all_new_quotes_using_service) ... ERROR
+test_update_factor_rejects_invalid_values (tests.test_rf04_tariff_catalog.Rf04TariffCatalogTests.test_update_factor_rejects_invalid_values) ... 
+  test_update_factor_rejects_invalid_values (tests.test_rf04_tariff_catalog.Rf04TariffCatalogTests.test_update_factor_rejects_invalid_values) (factor=0) ... ERROR
+  test_update_factor_rejects_invalid_values (tests.test_rf04_tariff_catalog.Rf04TariffCatalogTests.test_update_factor_rejects_invalid_values) (factor=-1) ... ERROR
+  test_update_factor_rejects_invalid_values (tests.test_rf04_tariff_catalog.Rf04TariffCatalogTests.test_update_factor_rejects_invalid_values) (factor=1.5) ... ERROR
+  test_update_factor_rejects_invalid_values (tests.test_rf04_tariff_catalog.Rf04TariffCatalogTests.test_update_factor_rejects_invalid_values) (factor=True) ... ERROR
+  test_update_factor_rejects_invalid_values (tests.test_rf04_tariff_catalog.Rf04TariffCatalogTests.test_update_factor_rejects_invalid_values) (factor='3') ... ERROR
+  test_update_factor_rejects_invalid_values (tests.test_rf04_tariff_catalog.Rf04TariffCatalogTests.test_update_factor_rejects_invalid_values) (factor=None) ... ERROR
+test_update_factor_rejects_invalid_values (tests.test_rf04_tariff_catalog.Rf04TariffCatalogTests.test_update_factor_rejects_invalid_values) ... ERROR
+test_update_factor_rejects_unknown_service (tests.test_rf04_tariff_catalog.Rf04TariffCatalogTests.test_update_factor_rejects_unknown_service) ... ERROR
+test_cached_route_does_not_bypass_validation (tests.test_validation_edges.ShipmentValidationTests.test_cached_route_does_not_bypass_validation) ... FAIL
+test_confirm_rejects_non_integer_weights (tests.test_validation_edges.ShipmentValidationTests.test_confirm_rejects_non_integer_weights) ... 
+  test_confirm_rejects_non_integer_weights (tests.test_validation_edges.ShipmentValidationTests.test_confirm_rejects_non_integer_weights) (weight=1.5) ... FAIL
+  test_confirm_rejects_non_integer_weights (tests.test_validation_edges.ShipmentValidationTests.test_confirm_rejects_non_integer_weights) (weight=2.0) ... FAIL
+  test_confirm_rejects_non_integer_weights (tests.test_validation_edges.ShipmentValidationTests.test_confirm_rejects_non_integer_weights) (weight='2') ... ERROR
+  test_confirm_rejects_non_integer_weights (tests.test_validation_edges.ShipmentValidationTests.test_confirm_rejects_non_integer_weights) (weight=None) ... ERROR
+  test_confirm_rejects_non_integer_weights (tests.test_validation_edges.ShipmentValidationTests.test_confirm_rejects_non_integer_weights) (weight=True) ... FAIL
+test_confirm_rejects_non_positive_weights (tests.test_validation_edges.ShipmentValidationTests.test_confirm_rejects_non_positive_weights) ... ok
+test_confirm_rejects_unknown_service (tests.test_validation_edges.ShipmentValidationTests.test_confirm_rejects_unknown_service) ... ok
+test_confirm_rejects_unknown_zone (tests.test_validation_edges.ShipmentValidationTests.test_confirm_rejects_unknown_zone) ... 
+  test_confirm_rejects_unknown_zone (tests.test_validation_edges.ShipmentValidationTests.test_confirm_rejects_unknown_zone) (zone='mars') ... ERROR
+  test_confirm_rejects_unknown_zone (tests.test_validation_edges.ShipmentValidationTests.test_confirm_rejects_unknown_zone) (zone='') ... ERROR
+  test_confirm_rejects_unknown_zone (tests.test_validation_edges.ShipmentValidationTests.test_confirm_rejects_unknown_zone) (zone=None) ... ERROR
+test_failed_confirmation_does_not_create_booking (tests.test_validation_edges.ShipmentValidationTests.test_failed_confirmation_does_not_create_booking) ... ERROR
+test_failed_update_does_not_change_revision_or_valid_prices (tests.test_validation_edges.ShipmentValidationTests.test_failed_update_does_not_change_revision_or_valid_prices) ... FAIL
+test_large_weight_keeps_integer_amount (tests.test_validation_edges.ShipmentValidationTests.test_large_weight_keeps_integer_amount) ... ok
+test_minimum_weight_one_is_accepted (tests.test_validation_edges.ShipmentValidationTests.test_minimum_weight_one_is_accepted) ... ok
+test_public_rate_mapping_is_read_only (tests.test_validation_edges.ShipmentValidationTests.test_public_rate_mapping_is_read_only) ... FAIL
+test_quote_rejects_invalid_requests_with_value_error (tests.test_validation_edges.ShipmentValidationTests.test_quote_rejects_invalid_requests_with_value_error) ... 
+  test_quote_rejects_invalid_requests_with_value_error (tests.test_validation_edges.ShipmentValidationTests.test_quote_rejects_invalid_requests_with_value_error) (zone='mars', weight=2, service='standard') ... ERROR
+  test_quote_rejects_invalid_requests_with_value_error (tests.test_validation_edges.ShipmentValidationTests.test_quote_rejects_invalid_requests_with_value_error) (zone='north', weight=2, service='overnight') ... ERROR
+  test_quote_rejects_invalid_requests_with_value_error (tests.test_validation_edges.ShipmentValidationTests.test_quote_rejects_invalid_requests_with_value_error) (zone='north', weight=0, service='standard') ... FAIL
+  test_quote_rejects_invalid_requests_with_value_error (tests.test_validation_edges.ShipmentValidationTests.test_quote_rejects_invalid_requests_with_value_error) (zone='north', weight=-3, service='express') ... FAIL
+  test_quote_rejects_invalid_requests_with_value_error (tests.test_validation_edges.ShipmentValidationTests.test_quote_rejects_invalid_requests_with_value_error) (zone='north', weight=2.5, service='standard') ... FAIL
+  test_quote_rejects_invalid_requests_with_value_error (tests.test_validation_edges.ShipmentValidationTests.test_quote_rejects_invalid_requests_with_value_error) (zone='north', weight=True, service='standard') ... FAIL
+test_update_rejects_invalid_rate (tests.test_validation_edges.ShipmentValidationTests.test_update_rejects_invalid_rate) ... 
+  test_update_rejects_invalid_rate (tests.test_validation_edges.ShipmentValidationTests.test_update_rejects_invalid_rate) (rate=0) ... FAIL
+  test_update_rejects_invalid_rate (tests.test_validation_edges.ShipmentValidationTests.test_update_rejects_invalid_rate) (rate=-1) ... FAIL
+  test_update_rejects_invalid_rate (tests.test_validation_edges.ShipmentValidationTests.test_update_rejects_invalid_rate) (rate=12.5) ... FAIL
+  test_update_rejects_invalid_rate (tests.test_validation_edges.ShipmentValidationTests.test_update_rejects_invalid_rate) (rate=True) ... FAIL
+  test_update_rejects_invalid_rate (tests.test_validation_edges.ShipmentValidationTests.test_update_rejects_invalid_rate) (rate='120') ... FAIL
+  test_update_rejects_invalid_rate (tests.test_validation_edges.ShipmentValidationTests.test_update_rejects_invalid_rate) (rate=None) ... FAIL
+test_update_rejects_invalid_rate (tests.test_validation_edges.ShipmentValidationTests.test_update_rejects_invalid_rate) ... ERROR
+test_update_rejects_unknown_zone (tests.test_validation_edges.ShipmentValidationTests.test_update_rejects_unknown_zone) ... FAIL
+test_concurrent_confirmations_keep_unique_numbers_and_correct_amounts (tests.test_concurrency.ConcurrentConfirmationTests.test_concurrent_confirmations_keep_unique_numbers_and_correct_amounts) ... ok
+
+======================================================================
+ERROR: test_cargo_is_not_aliased_with_standard_on_same_route (tests.test_rf04_tariff_catalog.Rf04TariffCatalogTests.test_cargo_is_not_aliased_with_standard_on_same_route)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\tests\test_rf04_tariff_catalog.py", line 27, in test_cargo_is_not_aliased_with_standard_on_same_route
+    self.assertEqual(self.app.quotes.quote("west", 2, "standard"), 240)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\routeflow\quotes.py", line 17, in quote
+    self._recent[route] = self.tariffs.calculate(zone, weight, service)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\routeflow\tariffs.py", line 17, in calculate
+    return self.rates[zone] * weight * self.factors[service]
+           ~~~~~~~~~~^^^^^^
+KeyError: 'west'
+
+======================================================================
+ERROR: test_cargo_uses_regular_lane_and_express_stays_priority (tests.test_rf04_tariff_catalog.Rf04TariffCatalogTests.test_cargo_uses_regular_lane_and_express_stays_priority)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\tests\test_rf04_tariff_catalog.py", line 61, in test_cargo_uses_regular_lane_and_express_stays_priority
+    cargo = self.app.bookings.confirm("west", 2, "cargo")
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\routeflow\bookings.py", line 33, in confirm
+    raise ValueError("invalid shipment")
+ValueError: invalid shipment
+
+======================================================================
+ERROR: test_confirmed_receipt_is_fixed_when_factor_changes (tests.test_rf04_tariff_catalog.Rf04TariffCatalogTests.test_confirmed_receipt_is_fixed_when_factor_changes)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\tests\test_rf04_tariff_catalog.py", line 52, in test_confirmed_receipt_is_fixed_when_factor_changes
+    old = self.app.bookings.confirm("west", 2, "cargo")
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\routeflow\bookings.py", line 33, in confirm
+    raise ValueError("invalid shipment")
+ValueError: invalid shipment
+
+======================================================================
+ERROR: test_factor_update_does_not_touch_other_services (tests.test_rf04_tariff_catalog.Rf04TariffCatalogTests.test_factor_update_does_not_touch_other_services)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\tests\test_rf04_tariff_catalog.py", line 47, in test_factor_update_does_not_touch_other_services
+    self.app.tariffs.update_factor("express", 3)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'TariffBook' object has no attribute 'update_factor'
+
+======================================================================
+ERROR: test_new_zone_west_and_service_cargo_are_priced (tests.test_rf04_tariff_catalog.Rf04TariffCatalogTests.test_new_zone_west_and_service_cargo_are_priced)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\tests\test_rf04_tariff_catalog.py", line 13, in test_new_zone_west_and_service_cargo_are_priced
+    self.assertEqual(self.app.quotes.quote("west", 2, "cargo"), 720)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\routeflow\quotes.py", line 17, in quote
+    self._recent[route] = self.tariffs.calculate(zone, weight, service)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\routeflow\tariffs.py", line 17, in calculate
+    return self.rates[zone] * weight * self.factors[service]
+           ~~~~~~~~~~^^^^^^
+KeyError: 'west'
+
+======================================================================
+ERROR: test_update_factor_applies_to_new_quotes_without_restart (tests.test_rf04_tariff_catalog.Rf04TariffCatalogTests.test_update_factor_applies_to_new_quotes_without_restart)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\tests\test_rf04_tariff_catalog.py", line 32, in test_update_factor_applies_to_new_quotes_without_restart
+    self.assertEqual(self.app.quotes.quote("west", 2, "cargo"), 720)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\routeflow\quotes.py", line 17, in quote
+    self._recent[route] = self.tariffs.calculate(zone, weight, service)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\routeflow\tariffs.py", line 17, in calculate
+    return self.rates[zone] * weight * self.factors[service]
+           ~~~~~~~~~~^^^^^^
+KeyError: 'west'
+
+======================================================================
+ERROR: test_update_factor_changes_all_new_quotes_using_service (tests.test_rf04_tariff_catalog.Rf04TariffCatalogTests.test_update_factor_changes_all_new_quotes_using_service)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\tests\test_rf04_tariff_catalog.py", line 40, in test_update_factor_changes_all_new_quotes_using_service
+    self.app.tariffs.update_factor("standard", 2)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'TariffBook' object has no attribute 'update_factor'
+
+======================================================================
+ERROR: test_update_factor_rejects_invalid_values (tests.test_rf04_tariff_catalog.Rf04TariffCatalogTests.test_update_factor_rejects_invalid_values) (factor=0)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\tests\test_rf04_tariff_catalog.py", line 75, in test_update_factor_rejects_invalid_values
+    self.app.tariffs.update_factor("cargo", bad)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'TariffBook' object has no attribute 'update_factor'
+
+======================================================================
+ERROR: test_update_factor_rejects_invalid_values (tests.test_rf04_tariff_catalog.Rf04TariffCatalogTests.test_update_factor_rejects_invalid_values) (factor=-1)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\tests\test_rf04_tariff_catalog.py", line 75, in test_update_factor_rejects_invalid_values
+    self.app.tariffs.update_factor("cargo", bad)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'TariffBook' object has no attribute 'update_factor'
+
+======================================================================
+ERROR: test_update_factor_rejects_invalid_values (tests.test_rf04_tariff_catalog.Rf04TariffCatalogTests.test_update_factor_rejects_invalid_values) (factor=1.5)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\tests\test_rf04_tariff_catalog.py", line 75, in test_update_factor_rejects_invalid_values
+    self.app.tariffs.update_factor("cargo", bad)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'TariffBook' object has no attribute 'update_factor'
+
+======================================================================
+ERROR: test_update_factor_rejects_invalid_values (tests.test_rf04_tariff_catalog.Rf04TariffCatalogTests.test_update_factor_rejects_invalid_values) (factor=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\tests\test_rf04_tariff_catalog.py", line 75, in test_update_factor_rejects_invalid_values
+    self.app.tariffs.update_factor("cargo", bad)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'TariffBook' object has no attribute 'update_factor'
+
+======================================================================
+ERROR: test_update_factor_rejects_invalid_values (tests.test_rf04_tariff_catalog.Rf04TariffCatalogTests.test_update_factor_rejects_invalid_values) (factor='3')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\tests\test_rf04_tariff_catalog.py", line 75, in test_update_factor_rejects_invalid_values
+    self.app.tariffs.update_factor("cargo", bad)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'TariffBook' object has no attribute 'update_factor'
+
+======================================================================
+ERROR: test_update_factor_rejects_invalid_values (tests.test_rf04_tariff_catalog.Rf04TariffCatalogTests.test_update_factor_rejects_invalid_values) (factor=None)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\tests\test_rf04_tariff_catalog.py", line 75, in test_update_factor_rejects_invalid_values
+    self.app.tariffs.update_factor("cargo", bad)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'TariffBook' object has no attribute 'update_factor'
+
+======================================================================
+ERROR: test_update_factor_rejects_invalid_values (tests.test_rf04_tariff_catalog.Rf04TariffCatalogTests.test_update_factor_rejects_invalid_values)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\tests\test_rf04_tariff_catalog.py", line 76, in test_update_factor_rejects_invalid_values
+    self.assertEqual(self.app.quotes.quote("west", 1, "cargo"), 360)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\routeflow\quotes.py", line 17, in quote
+    self._recent[route] = self.tariffs.calculate(zone, weight, service)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\routeflow\tariffs.py", line 17, in calculate
+    return self.rates[zone] * weight * self.factors[service]
+           ~~~~~~~~~~^^^^^^
+KeyError: 'west'
+
+======================================================================
+ERROR: test_update_factor_rejects_unknown_service (tests.test_rf04_tariff_catalog.Rf04TariffCatalogTests.test_update_factor_rejects_unknown_service)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\tests\test_rf04_tariff_catalog.py", line 68, in test_update_factor_rejects_unknown_service
+    self.app.tariffs.update_factor("overnight", 2)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'TariffBook' object has no attribute 'update_factor'
+
+======================================================================
+ERROR: test_confirm_rejects_non_integer_weights (tests.test_validation_edges.ShipmentValidationTests.test_confirm_rejects_non_integer_weights) (weight='2')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\tests\test_validation_edges.py", line 22, in test_confirm_rejects_non_integer_weights
+    self.app.bookings.confirm("north", bad, "standard")
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\routeflow\bookings.py", line 32, in confirm
+    if weight <= 0 or service not in ("standard", "express"):
+       ^^^^^^^^^^^
+TypeError: '<=' not supported between instances of 'str' and 'int'
+
+======================================================================
+ERROR: test_confirm_rejects_non_integer_weights (tests.test_validation_edges.ShipmentValidationTests.test_confirm_rejects_non_integer_weights) (weight=None)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\tests\test_validation_edges.py", line 22, in test_confirm_rejects_non_integer_weights
+    self.app.bookings.confirm("north", bad, "standard")
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\routeflow\bookings.py", line 32, in confirm
+    if weight <= 0 or service not in ("standard", "express"):
+       ^^^^^^^^^^^
+TypeError: '<=' not supported between instances of 'NoneType' and 'int'
+
+======================================================================
+ERROR: test_confirm_rejects_unknown_zone (tests.test_validation_edges.ShipmentValidationTests.test_confirm_rejects_unknown_zone) (zone='mars')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\tests\test_validation_edges.py", line 28, in test_confirm_rejects_unknown_zone
+    self.app.bookings.confirm(bad, 2, "standard")
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\routeflow\bookings.py", line 34, in confirm
+    amount = self.quotes.quote(zone, weight, service)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\routeflow\quotes.py", line 17, in quote
+    self._recent[route] = self.tariffs.calculate(zone, weight, service)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\routeflow\tariffs.py", line 17, in calculate
+    return self.rates[zone] * weight * self.factors[service]
+           ~~~~~~~~~~^^^^^^
+KeyError: 'mars'
+
+======================================================================
+ERROR: test_confirm_rejects_unknown_zone (tests.test_validation_edges.ShipmentValidationTests.test_confirm_rejects_unknown_zone) (zone='')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\tests\test_validation_edges.py", line 28, in test_confirm_rejects_unknown_zone
+    self.app.bookings.confirm(bad, 2, "standard")
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\routeflow\bookings.py", line 34, in confirm
+    amount = self.quotes.quote(zone, weight, service)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\routeflow\quotes.py", line 17, in quote
+    self._recent[route] = self.tariffs.calculate(zone, weight, service)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\routeflow\tariffs.py", line 17, in calculate
+    return self.rates[zone] * weight * self.factors[service]
+           ~~~~~~~~~~^^^^^^
+KeyError: ''
+
+======================================================================
+ERROR: test_confirm_rejects_unknown_zone (tests.test_validation_edges.ShipmentValidationTests.test_confirm_rejects_unknown_zone) (zone=None)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\tests\test_validation_edges.py", line 28, in test_confirm_rejects_unknown_zone
+    self.app.bookings.confirm(bad, 2, "standard")
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\routeflow\bookings.py", line 34, in confirm
+    amount = self.quotes.quote(zone, weight, service)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\routeflow\quotes.py", line 17, in quote
+    self._recent[route] = self.tariffs.calculate(zone, weight, service)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\routeflow\tariffs.py", line 17, in calculate
+    return self.rates[zone] * weight * self.factors[service]
+           ~~~~~~~~~~^^^^^^
+KeyError: None
+
+======================================================================
+ERROR: test_failed_confirmation_does_not_create_booking (tests.test_validation_edges.ShipmentValidationTests.test_failed_confirmation_does_not_create_booking)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\tests\test_validation_edges.py", line 70, in test_failed_confirmation_does_not_create_booking
+    self.app.bookings.confirm("mars", 2, "standard")
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\routeflow\bookings.py", line 34, in confirm
+    amount = self.quotes.quote(zone, weight, service)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\routeflow\quotes.py", line 17, in quote
+    self._recent[route] = self.tariffs.calculate(zone, weight, service)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\routeflow\tariffs.py", line 17, in calculate
+    return self.rates[zone] * weight * self.factors[service]
+           ~~~~~~~~~~^^^^^^
+KeyError: 'mars'
+
+======================================================================
+ERROR: test_quote_rejects_invalid_requests_with_value_error (tests.test_validation_edges.ShipmentValidationTests.test_quote_rejects_invalid_requests_with_value_error) (zone='mars', weight=2, service='standard')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\tests\test_validation_edges.py", line 48, in test_quote_rejects_invalid_requests_with_value_error
+    self.app.quotes.quote(zone, weight, service)
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\routeflow\quotes.py", line 17, in quote
+    self._recent[route] = self.tariffs.calculate(zone, weight, service)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\routeflow\tariffs.py", line 17, in calculate
+    return self.rates[zone] * weight * self.factors[service]
+           ~~~~~~~~~~^^^^^^
+KeyError: 'mars'
+
+======================================================================
+ERROR: test_quote_rejects_invalid_requests_with_value_error (tests.test_validation_edges.ShipmentValidationTests.test_quote_rejects_invalid_requests_with_value_error) (zone='north', weight=2, service='overnight')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\tests\test_validation_edges.py", line 48, in test_quote_rejects_invalid_requests_with_value_error
+    self.app.quotes.quote(zone, weight, service)
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\routeflow\quotes.py", line 17, in quote
+    self._recent[route] = self.tariffs.calculate(zone, weight, service)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\routeflow\tariffs.py", line 17, in calculate
+    return self.rates[zone] * weight * self.factors[service]
+                                       ~~~~~~~~~~~~^^^^^^^^^
+KeyError: 'overnight'
+
+======================================================================
+ERROR: test_update_rejects_invalid_rate (tests.test_validation_edges.ShipmentValidationTests.test_update_rejects_invalid_rate)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\tests\test_validation_edges.py", line 91, in test_update_rejects_invalid_rate
+    self.assertEqual(self.app.quotes.quote("north", 2, "standard"), 200)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\routeflow\quotes.py", line 17, in quote
+    self._recent[route] = self.tariffs.calculate(zone, weight, service)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\routeflow\tariffs.py", line 17, in calculate
+    return self.rates[zone] * weight * self.factors[service]
+           ~~~~~~~~~~~~~~~~~^~~~~~~~
+TypeError: unsupported operand type(s) for *: 'NoneType' and 'int'
+
+======================================================================
+FAIL: test_cached_route_does_not_bypass_validation (tests.test_validation_edges.ShipmentValidationTests.test_cached_route_does_not_bypass_validation)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\tests\test_validation_edges.py", line 52, in test_cached_route_does_not_bypass_validation
+    with self.assertRaises(ValueError):
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_confirm_rejects_non_integer_weights (tests.test_validation_edges.ShipmentValidationTests.test_confirm_rejects_non_integer_weights) (weight=1.5)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\tests\test_validation_edges.py", line 21, in test_confirm_rejects_non_integer_weights
+    with self.assertRaises(ValueError):
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_confirm_rejects_non_integer_weights (tests.test_validation_edges.ShipmentValidationTests.test_confirm_rejects_non_integer_weights) (weight=2.0)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\tests\test_validation_edges.py", line 21, in test_confirm_rejects_non_integer_weights
+    with self.assertRaises(ValueError):
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_confirm_rejects_non_integer_weights (tests.test_validation_edges.ShipmentValidationTests.test_confirm_rejects_non_integer_weights) (weight=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\tests\test_validation_edges.py", line 21, in test_confirm_rejects_non_integer_weights
+    with self.assertRaises(ValueError):
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_failed_update_does_not_change_revision_or_valid_prices (tests.test_validation_edges.ShipmentValidationTests.test_failed_update_does_not_change_revision_or_valid_prices)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\tests\test_validation_edges.py", line 95, in test_failed_update_does_not_change_revision_or_valid_prices
+    with self.assertRaises(ValueError):
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_public_rate_mapping_is_read_only (tests.test_validation_edges.ShipmentValidationTests.test_public_rate_mapping_is_read_only)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\tests\test_validation_edges.py", line 103, in test_public_rate_mapping_is_read_only
+    with self.assertRaises(TypeError):
+AssertionError: TypeError not raised
+
+======================================================================
+FAIL: test_quote_rejects_invalid_requests_with_value_error (tests.test_validation_edges.ShipmentValidationTests.test_quote_rejects_invalid_requests_with_value_error) (zone='north', weight=0, service='standard')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\tests\test_validation_edges.py", line 47, in test_quote_rejects_invalid_requests_with_value_error
+    with self.assertRaises(ValueError):
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_quote_rejects_invalid_requests_with_value_error (tests.test_validation_edges.ShipmentValidationTests.test_quote_rejects_invalid_requests_with_value_error) (zone='north', weight=-3, service='express')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\tests\test_validation_edges.py", line 47, in test_quote_rejects_invalid_requests_with_value_error
+    with self.assertRaises(ValueError):
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_quote_rejects_invalid_requests_with_value_error (tests.test_validation_edges.ShipmentValidationTests.test_quote_rejects_invalid_requests_with_value_error) (zone='north', weight=2.5, service='standard')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\tests\test_validation_edges.py", line 47, in test_quote_rejects_invalid_requests_with_value_error
+    with self.assertRaises(ValueError):
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_quote_rejects_invalid_requests_with_value_error (tests.test_validation_edges.ShipmentValidationTests.test_quote_rejects_invalid_requests_with_value_error) (zone='north', weight=True, service='standard')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\tests\test_validation_edges.py", line 47, in test_quote_rejects_invalid_requests_with_value_error
+    with self.assertRaises(ValueError):
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_update_rejects_invalid_rate (tests.test_validation_edges.ShipmentValidationTests.test_update_rejects_invalid_rate) (rate=0)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\tests\test_validation_edges.py", line 89, in test_update_rejects_invalid_rate
+    with self.assertRaises(ValueError):
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_update_rejects_invalid_rate (tests.test_validation_edges.ShipmentValidationTests.test_update_rejects_invalid_rate) (rate=-1)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\tests\test_validation_edges.py", line 89, in test_update_rejects_invalid_rate
+    with self.assertRaises(ValueError):
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_update_rejects_invalid_rate (tests.test_validation_edges.ShipmentValidationTests.test_update_rejects_invalid_rate) (rate=12.5)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\tests\test_validation_edges.py", line 89, in test_update_rejects_invalid_rate
+    with self.assertRaises(ValueError):
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_update_rejects_invalid_rate (tests.test_validation_edges.ShipmentValidationTests.test_update_rejects_invalid_rate) (rate=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\tests\test_validation_edges.py", line 89, in test_update_rejects_invalid_rate
+    with self.assertRaises(ValueError):
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_update_rejects_invalid_rate (tests.test_validation_edges.ShipmentValidationTests.test_update_rejects_invalid_rate) (rate='120')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\tests\test_validation_edges.py", line 89, in test_update_rejects_invalid_rate
+    with self.assertRaises(ValueError):
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_update_rejects_invalid_rate (tests.test_validation_edges.ShipmentValidationTests.test_update_rejects_invalid_rate) (rate=None)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\tests\test_validation_edges.py", line 89, in test_update_rejects_invalid_rate
+    with self.assertRaises(ValueError):
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_update_rejects_unknown_zone (tests.test_validation_edges.ShipmentValidationTests.test_update_rejects_unknown_zone)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\tests\test_validation_edges.py", line 80, in test_update_rejects_unknown_zone
+    with self.assertRaises(ValueError):
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 24 tests in 0.049s
+
+FAILED (failures=17, errors=24)
