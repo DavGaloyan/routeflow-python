@@ -1,0 +1,42 @@
+test_new_confirmation_uses_new_rate_while_old_receipt_stays_fixed (tests.test_rf03_receipt_snapshot.Rf03ReceiptSnapshotTests.test_new_confirmation_uses_new_rate_while_old_receipt_stays_fixed) ... FAIL
+test_receipt_keeps_confirmed_amount_after_explicit_refresh (tests.test_rf03_receipt_snapshot.Rf03ReceiptSnapshotTests.test_receipt_keeps_confirmed_amount_after_explicit_refresh) ... FAIL
+test_receipt_keeps_confirmed_amount_after_rate_update (tests.test_rf03_receipt_snapshot.Rf03ReceiptSnapshotTests.test_receipt_keeps_confirmed_amount_after_rate_update) ... FAIL
+test_receipt_survives_multiple_tariff_changes (tests.test_rf03_receipt_snapshot.Rf03ReceiptSnapshotTests.test_receipt_survives_multiple_tariff_changes) ... FAIL
+test_receipts_match_confirmed_amounts_for_different_services (tests.test_rf03_receipt_snapshot.Rf03ReceiptSnapshotTests.test_receipts_match_confirmed_amounts_for_different_services) ... ok
+
+======================================================================
+FAIL: test_new_confirmation_uses_new_rate_while_old_receipt_stays_fixed (tests.test_rf03_receipt_snapshot.Rf03ReceiptSnapshotTests.test_new_confirmation_uses_new_rate_while_old_receipt_stays_fixed)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\tests\test_rf03_receipt_snapshot.py", line 28, in test_new_confirmation_uses_new_rate_while_old_receipt_stays_fixed
+    self.assertEqual(self.app.receipts.receipt(old["number"])["amount"], 200)
+AssertionError: 240 != 200
+
+======================================================================
+FAIL: test_receipt_keeps_confirmed_amount_after_explicit_refresh (tests.test_rf03_receipt_snapshot.Rf03ReceiptSnapshotTests.test_receipt_keeps_confirmed_amount_after_explicit_refresh)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\tests\test_rf03_receipt_snapshot.py", line 21, in test_receipt_keeps_confirmed_amount_after_explicit_refresh
+    self.assertEqual(self.app.receipts.receipt(order["number"])["amount"], 200)
+AssertionError: 240 != 200
+
+======================================================================
+FAIL: test_receipt_keeps_confirmed_amount_after_rate_update (tests.test_rf03_receipt_snapshot.Rf03ReceiptSnapshotTests.test_receipt_keeps_confirmed_amount_after_rate_update)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\tests\test_rf03_receipt_snapshot.py", line 15, in test_receipt_keeps_confirmed_amount_after_rate_update
+    self.assertEqual(self.app.receipts.receipt(order["number"])["amount"], 200)
+AssertionError: 240 != 200
+
+======================================================================
+FAIL: test_receipt_survives_multiple_tariff_changes (tests.test_rf03_receipt_snapshot.Rf03ReceiptSnapshotTests.test_receipt_survives_multiple_tariff_changes)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\tests\test_rf03_receipt_snapshot.py", line 35, in test_receipt_survives_multiple_tariff_changes
+    self.assertEqual(self.app.receipts.receipt(order["number"])["amount"], 480)
+AssertionError: 900 != 480
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.026s
+
+FAILED (failures=4)
