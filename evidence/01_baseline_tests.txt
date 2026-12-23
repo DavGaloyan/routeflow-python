@@ -1,0 +1,9 @@
+test_dispatch (test_smoke.RouteTests.test_dispatch) ... ok
+test_express (test_smoke.RouteTests.test_express) ... ok
+test_receipt (test_smoke.RouteTests.test_receipt) ... ok
+test_standard (test_smoke.RouteTests.test_standard) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.001s
+
+OK
