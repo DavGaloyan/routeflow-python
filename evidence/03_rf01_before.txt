@@ -1,0 +1,34 @@
+test_confirmed_express_after_standard_keeps_double_price (tests.test_rf01_quote_cache.Rf01QuoteCacheTests.test_confirmed_express_after_standard_keeps_double_price) ... FAIL
+test_express_quote_after_standard_same_weight_is_not_aliased (tests.test_rf01_quote_cache.Rf01QuoteCacheTests.test_express_quote_after_standard_same_weight_is_not_aliased) ... FAIL
+test_same_weight_in_other_zone_is_quoted_separately (tests.test_rf01_quote_cache.Rf01QuoteCacheTests.test_same_weight_in_other_zone_is_quoted_separately) ... ok
+test_standard_quote_after_express_same_weight_is_not_aliased (tests.test_rf01_quote_cache.Rf01QuoteCacheTests.test_standard_quote_after_express_same_weight_is_not_aliased) ... FAIL
+test_tariff_arithmetic_is_correct_for_both_services (tests.test_rf01_quote_cache.Rf01QuoteCacheTests.test_tariff_arithmetic_is_correct_for_both_services) ... ok
+
+======================================================================
+FAIL: test_confirmed_express_after_standard_keeps_double_price (tests.test_rf01_quote_cache.Rf01QuoteCacheTests.test_confirmed_express_after_standard_keeps_double_price)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\tests\test_rf01_quote_cache.py", line 29, in test_confirmed_express_after_standard_keeps_double_price
+    self.assertEqual(second["amount"], 400)
+AssertionError: 200 != 400
+
+======================================================================
+FAIL: test_express_quote_after_standard_same_weight_is_not_aliased (tests.test_rf01_quote_cache.Rf01QuoteCacheTests.test_express_quote_after_standard_same_weight_is_not_aliased)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\tests\test_rf01_quote_cache.py", line 19, in test_express_quote_after_standard_same_weight_is_not_aliased
+    self.assertEqual(self.app.quotes.quote("north", 2, "express"), 400)
+AssertionError: 200 != 400
+
+======================================================================
+FAIL: test_standard_quote_after_express_same_weight_is_not_aliased (tests.test_rf01_quote_cache.Rf01QuoteCacheTests.test_standard_quote_after_express_same_weight_is_not_aliased)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Documents\01_routeflow_python\01_routeflow_python\tests\test_rf01_quote_cache.py", line 23, in test_standard_quote_after_express_same_weight_is_not_aliased
+    self.assertEqual(self.app.quotes.quote("north", 2, "standard"), 200)
+AssertionError: 400 != 200
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.004s
+
+FAILED (failures=3)
